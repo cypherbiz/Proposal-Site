@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💌</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Always-on floating hearts -->
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <!-- LANDING -->
+  <section class="landing wrap" id="landing">
+    <h1 class="title" id="mainTitle">Happy Valentine's Date 💖</h1>
+    <p class="subtitle" id="mainSubtitle">Tap to open your surprise I have been cooking.</p>
+
+    <button class="heart-btn" id="launchBtn" aria-label="Open letter">
+      <span class="heart-icon">💗</span>
+      <span>Open</span>
+    </button>
+
+    <p class="hint">Made with love • For my home • By your's ✨</p>
+  </section>
+
+  <!-- ASK SCENE -->
+  <section class="overlay" id="overlay" aria-hidden="true">
+    <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+    <div class="envelope-stage" id="envelopeStage">
+      <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="tri-left"></div>
+        <div class="tri-right"></div>
+        <div class="front"></div>
+
+        <div class="open-area" id="openArea">
+          <div class="open-badge">
+            <div class="open-text">Open me</div>
+            <button class="open-btn" id="openEnvelopeBtn" aria-label="Open envelope">💖</button>
+          </div>
+        </div>
+
+        <!-- ASK LETTER -->
+        <div class="letter ruled" id="askLetter">
+          <div class="letter-inner">
+            <div class="letter-title" id="letterTitle">Hey Nidhi 💌</div>
+            <p class="letter-body" id="letterBody">Will you be my Valentine?</p>
+
+            <p class="nudge" id="nudgeText"></p>
+
+            <div class="btn-row" id="btnRow">
+              <button class="pill yes" id="yesBtn">Yes 💞</button>
+              <button class="pill no" id="noBtn">No</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT PAGE -->
+  <section class="result" id="result" aria-hidden="true">
+    <div class="result-inner">
+      <h2 class="result-title">YAYYY 💖</h2>
+      <p class="result-sub">Since this is all I can ask for now, Here's some make up promises😌✨</p>
+
+      <div class="result-letter ruled" role="article" aria-label="Benefits letter">
+        <div class="result-letter-inner">
+          <div class="result-letter-head">Benefits of saying yes <br> (would have done anyways 🥰)</div>
+          <ul class="benefits">
+            <li>Cute vc dates (games, movies, late night talks)</li>
+            <li>Unlimited compliments coz I love spoiling you 🥰</li>
+            <li>Playlists cooked just for you</li>
+            <li>24/7 emotional support 🤍</li>
+            <li>Bonus: There's something more to come soon so stay tuned 👀</li>
+          </ul>
+          <div class="result-foot">
+            I promise I'll do everything in my power to make your first valentine's special 💞<br>
+            No matter the distance. All yours. Always 💖</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
